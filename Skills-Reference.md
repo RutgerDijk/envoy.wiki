@@ -1,12 +1,12 @@
 # Skills Reference
 
-Envoy includes 24 skills organized by purpose.
+Envoy includes 25 skills organized by purpose.
 
 ## Core Workflow
 
 | Skill | Trigger |
 |-------|---------|
-| `envoy:brainstorming` | Starting any new feature or significant change |
+| `envoy:brainstorm` | Starting any new feature or significant change |
 | `envoy:writing-plans` | Have a design doc, need implementation plan |
 | `envoy:executing-plans` | Have a plan, ready to start coding |
 | `envoy:pickup` | Ready to implement a GitHub issue from brainstorming |
@@ -48,6 +48,7 @@ Envoy includes 24 skills organized by purpose.
 | `envoy:using-git-worktrees` | Starting feature work needing isolation |
 | `envoy:docstrings` | Public APIs need documentation |
 | `envoy:wiki-sync` | After updating documentation in docs/wiki/ |
+| `envoy:costs` | View token usage and estimated costs for this project |
 | `envoy:using-envoy` | Starting any conversation (auto-loaded) |
 | `envoy:writing-skills` | Creating or editing Envoy skills |
 
@@ -57,7 +58,7 @@ Envoy includes 24 skills organized by purpose.
 - `test-driven-development`, `systematic-debugging`, `verification`
 
 **Flexible skills** (adapt principles to context):
-- `brainstorming`, `writing-plans`, `search-first`
+- `brainstorm`, `writing-plans`, `search-first`
 
 ## Skill Anatomy
 

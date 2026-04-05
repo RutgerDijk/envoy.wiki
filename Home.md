@@ -10,6 +10,7 @@ Professional development workflows for Claude Code and GitHub Copilot.
 - [[Hooks]] — Automation hooks and profiles
 - [[Stack Profiles]] — Technology-specific best practices
 - [[Token Optimization]] — How Envoy minimizes token usage
+- [[Context Efficiency]] — LITM-aware prompts, session continuity, agent coordination, output compression
 - [[Advanced Patterns]] — Eval harness, search-first, cleanup pass, iterative retrieval
 
 ## What Is Envoy?
