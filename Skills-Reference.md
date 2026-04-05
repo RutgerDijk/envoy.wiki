@@ -1,6 +1,6 @@
 # Skills Reference
 
-Envoy includes 25 skills organized by purpose.
+Envoy includes 24 skills organized by purpose.
 
 ## Core Workflow
 

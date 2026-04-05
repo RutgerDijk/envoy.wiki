@@ -88,13 +88,6 @@ When multiple agents run in parallel (via `dispatching-parallel-agents` or `exec
 - **Check ownership:** Prevents two agents from editing the same file
 - **Read unread:** Agents see others' discoveries to avoid duplicating work
 
-```javascript
-const scratchpad = require('../../lib/agent-scratchpad');
-const pad = scratchpad.load();
-scratchpad.post(pad, 'agent-A', 'discovery', 'UserService needs new param', ['src/Services/UserService.cs']);
-scratchpad.save(pad);
-```
-
 The orchestrator checks `scratchpad.getConflicts(pad)` after agents complete, before integrating changes.
 
 ## Session State Continuity
@@ -102,14 +95,6 @@ The orchestrator checks `scratchpad.getConflicts(pad)` after agents complete, be
 **Lib:** `lib/session-state.js`
 
 Persists task progress, decisions, files modified, and test results to `.envoy-session.json`. Survives context compaction and session restarts.
-
-```javascript
-const session = require('../../lib/session-state');
-const state = session.load();
-session.updateTask(state, 'task-3', 'done', 'Implemented repository');
-session.addDecision(state, 'Used Guid for PK — matches existing entities');
-session.save(state);
-```
 
 `session-start.sh` auto-detects this file and surfaces progress (~300-500 tokens vs 10K+ cold start). `finishing-branch` clears it when the branch ships.
 
